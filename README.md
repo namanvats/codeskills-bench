@@ -2,7 +2,7 @@
 
 23 small Python tasks modeled on the code changes engineers refuse to hand to AI today — dependency migrations, merge conflicts, compliance-preserving refactors, and the subtle bugs that CI pretends to catch but doesn't.
 
-**Published dataset:** [nvats/codeskills-bench@v0.1](https://registry.harborframework.com/datasets/nvats/codeskills-bench) · Harbor-native · 23/23 oracle-solvable
+**Published dataset:** [nvats/codeskills-bench@v0.1](https://registry.harborframework.com/datasets/nvats/codeskills-bench) · Harbor-native · 23/23 oracle-solvable · MIT license
 
 ## What's in here
 
