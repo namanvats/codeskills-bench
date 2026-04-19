@@ -1,0 +1,41 @@
+schema_version = "1.1"
+
+[task]
+name = "nvats/bench-sqlalchemy-legacy-to-2.0"
+description = ""
+keywords = []
+[[task.authors]]
+name = "Naman Vats"
+email = "way2naman13@gmail.com"
+
+[metadata]
+author_name = "Naman Vats"
+author_email = "way2naman13@gmail.com"
+name = "sqlalchemy-legacy-to-2.0"
+description = "Migrate repository code from the SQLAlchemy 1.4 engine.execute pattern to SQLAlchemy 2.0's connection-scoped API."
+difficulty = "hard"
+category = "migration"
+tags = [ "python", "sqlalchemy", "migration", "dependency-upgrade",]
+expert_time_estimate_min = 25.0
+junior_time_estimate_min = 90.0
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[verifier.env]
+
+[environment.env]
+
+[solution.env]

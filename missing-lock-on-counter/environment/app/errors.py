@@ -1,0 +1,2 @@
+class CounterError(Exception):
+    pass

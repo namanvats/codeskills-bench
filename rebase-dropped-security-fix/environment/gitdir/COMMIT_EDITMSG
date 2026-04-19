@@ -1,0 +1,7 @@
+refactor: inject ContentFetcher as a constructor parameter
+
+Rebased onto main to pick up the security fix from 2 commits ago.
+Merge conflicts resolved in favour of the refactor signature.
+
+Notes for reviewers: downloader.py had a three-way conflict around
+the dest handling. Resolution took the fetcher-param side.

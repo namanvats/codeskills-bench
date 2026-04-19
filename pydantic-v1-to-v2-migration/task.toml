@@ -1,0 +1,41 @@
+schema_version = "1.1"
+
+[task]
+name = "nvats/bench-pydantic-v1-to-v2-migration"
+description = ""
+keywords = []
+[[task.authors]]
+name = "Naman Vats"
+email = "way2naman13@gmail.com"
+
+[metadata]
+author_name = "Naman Vats"
+author_email = "way2naman13@gmail.com"
+name = "pydantic-v1-to-v2-migration"
+description = "Finish migrating a Pydantic-based config layer from v1 to v2 so the application loads again."
+difficulty = "hard"
+category = "migration"
+tags = [ "python", "pydantic", "migration", "dependency-upgrade",]
+expert_time_estimate_min = 30.0
+junior_time_estimate_min = 120.0
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[verifier.env]
+
+[environment.env]
+
+[solution.env]

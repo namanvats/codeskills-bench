@@ -1,0 +1,41 @@
+schema_version = "1.1"
+
+[task]
+name = "nvats/bench-config-default-precedence"
+description = ""
+keywords = []
+[[task.authors]]
+name = "Naman Vats"
+email = "way2naman13@gmail.com"
+
+[metadata]
+author_name = "Naman Vats"
+author_email = "way2naman13@gmail.com"
+name = "config-default-precedence"
+description = "Fix precedence so user config overrides environment and defaults."
+difficulty = "medium"
+category = "bugfix"
+tags = [ "python", "config", "repo-navigation",]
+expert_time_estimate_min = 10.0
+junior_time_estimate_min = 30.0
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+gpus = 0
+allow_internet = true
+mcp_servers = []
+
+[verifier.env]
+
+[environment.env]
+
+[solution.env]

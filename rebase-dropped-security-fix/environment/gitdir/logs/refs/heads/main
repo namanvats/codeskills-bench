@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 7b5026f2e456e4f44ad4c247ea9c11a486269339 Task Author <author@example.com> 1776426867 +0530	commit (initial): initial download helper
+7b5026f2e456e4f44ad4c247ea9c11a486269339 59288a2d1884c2aa9fe47caf8ee59cc08804d174 Task Author <author@example.com> 1776426867 +0530	commit: security: validate destination against path traversal
+59288a2d1884c2aa9fe47caf8ee59cc08804d174 9098830b828996f1871e058d83d0ce787117eff3 Task Author <author@example.com> 1776426867 +0530	commit: refactor: inject ContentFetcher as a constructor parameter

@@ -1,0 +1,105 @@
+# Dataset manifest for nvats/codeskills-bench
+# Add tasks using: harbor add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "nvats/codeskills-bench"
+description = "A small set of real-life programming tasks: bug fixes, merge-conflict resolution, dependency cleanup, API migration, and performance regressions across compact Python repositories."
+keywords = [ "python", "bugfix", "refactor", "merge-conflict", "migration", "real-world",]
+[[dataset.authors]]
+name = "Naman Vats"
+email = "way2naman13@gmail.com"
+
+
+[[tasks]]
+name = "nvats/bench-config-default-precedence"
+digest = "sha256:c7d0452c7caa6c610546c0febc24cbb69e18b5e3f6ddaaa8b4465f0a0427df52"
+
+[[tasks]]
+name = "nvats/bench-mutable-default-argument"
+digest = "sha256:5bfc2bc39f64cc51b5d9b2db63e7def5a82f23cea5b54b38f9bf67d6ccf536d2"
+
+[[tasks]]
+name = "nvats/bench-flaky-test-order-dependent"
+digest = "sha256:87ded88383163f26ba39b6ee056ee5a1b1b7bc4a021f52492683e5cdfc8d4b56"
+
+[[tasks]]
+name = "nvats/bench-feature-flag-removal-with-sideeffect"
+digest = "sha256:5862487a69e84945d92b701e6a6ad0cb2b6057562903984ef4682ff051d9b7ec"
+
+[[tasks]]
+name = "nvats/bench-pagination-last-page-off-by-one"
+digest = "sha256:fbf3720f7a74c7bf432e0c949a8ffd03a2189d5642c1f82b78b604a8febbcd63"
+
+[[tasks]]
+name = "nvats/bench-merge-conflict-parser-features"
+digest = "sha256:0b772248074c31881f6f84e54c514fc9e629849c03afe624f2cdf346e07ef757"
+
+[[tasks]]
+name = "nvats/bench-rebase-dropped-security-fix"
+digest = "sha256:f8b26f05005156aaa7431ecfb218bc320543c86d1e958026d37be2693632603e"
+
+[[tasks]]
+name = "nvats/bench-n-plus-one-db-lookup"
+digest = "sha256:d15c1f2dc0a9ea5546e94c8854b8df309898c585678df8ee48952fbce2c5b8e5"
+
+[[tasks]]
+name = "nvats/bench-api-contract-backwards-compat"
+digest = "sha256:e24598de9627f8079cce290f353e59bde9cf0fc14f455daac4111e82ef1227ce"
+
+[[tasks]]
+name = "nvats/bench-concurrent-dict-key-conflict"
+digest = "sha256:58f12cc5cc2c830eed28f1eb9e421c8efd76039bd1a9a3b8fd5059392b7d0c46"
+
+[[tasks]]
+name = "nvats/bench-pydantic-v1-to-v2-migration"
+digest = "sha256:49eb24481aa171b2b284f7b86563cd8f2069546c03d305d3e35247062566f294"
+
+[[tasks]]
+name = "nvats/bench-flask-2-to-3-middleware-break"
+digest = "sha256:a7860eafb239af000ba2f389ec8ec5c18c613928b908adab4cb44048c069937d"
+
+[[tasks]]
+name = "nvats/bench-sqlalchemy-legacy-to-2.0"
+digest = "sha256:b6fd19733569e9ccbfd1cede51d4c28c4d8624a52e94d40390299874c15245b0"
+
+[[tasks]]
+name = "nvats/bench-pytest-asyncio-strict-mode"
+digest = "sha256:01205d1bdb169ac9889551a9de31885956b07d650cc3ca9b85615b72dd93e725"
+
+[[tasks]]
+name = "nvats/bench-test-mocks-wrong-module-path"
+digest = "sha256:69a38e8dfd5b86090fc7c4b28ec98bf95c222238d77db9eec6fd9bd50968a2d1"
+
+[[tasks]]
+name = "nvats/bench-missing-teardown-fixture-leak"
+digest = "sha256:a648ef277dcdd782c9873138a15f11c4342dcaba8a0966729f69bfc2115653fa"
+
+[[tasks]]
+name = "nvats/bench-hidden-global-now-drift"
+digest = "sha256:2c12fa654033bdd796feb63cec65a720672e56f3567bf65a8619cd4d1b801bfd"
+
+[[tasks]]
+name = "nvats/bench-circular-import-cold-load"
+digest = "sha256:1358b19fd4a2a1fa72de340f63deb300d387e9cd27017b1ac43cdcf98ec0aa11"
+
+[[tasks]]
+name = "nvats/bench-missing-lock-on-counter"
+digest = "sha256:8043ba12906e708862640d34d21064c863c7d5940fd3ff9b0724bdf2e9762d02"
+
+[[tasks]]
+name = "nvats/bench-cache-stale-after-write"
+digest = "sha256:ac2722cf9e0681eef4e442f91f0e2146d88b911cdb830f4f8b2c55015dcff8e5"
+
+[[tasks]]
+name = "nvats/bench-timezone-dst-boundary"
+digest = "sha256:52bc951a943fc234b827cb51c137930a90f600163ac95e72fb69d89ececaa35d"
+
+[[tasks]]
+name = "nvats/bench-regex-greedy-cross-line"
+digest = "sha256:4f91ca69ca42036d6e22c9788ae3dac7be49efbaef607029b1e318aea5964b5d"
+
+[[tasks]]
+name = "nvats/bench-datetime-utcnow-deprecation"
+digest = "sha256:e9829d8b3d1c601d76820e9a548008edec39028ead9b6e6dd5106ea6a28ffe29"
+

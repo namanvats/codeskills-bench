@@ -1,0 +1,2 @@
+class GreeterError(Exception):
+    pass
